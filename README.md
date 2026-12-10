@@ -88,4 +88,4 @@ python main.py --phase test --dataset radar2 --data_path ../data
 
 The conference took place in 2025. The proceedings article was published in 2026.
 
-Questions about the implementation can be directed to [Jianpu Liu](mailto:liujianpu@tju.edu.cn).
+For implementation questions, email Jianpu Liu at [liujianpu@tju.edu.cn](mailto:liujianpu@tju.edu.cn).
